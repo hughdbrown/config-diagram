@@ -13,11 +13,16 @@ permissions:
 env:
   RUST_VERSION: "1.100.1"
 
+# Windows would otherwise use PowerShell.
+defaults:
+  run:
+    shell: bash
+
 jobs:
   check:
     strategy:
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest, macos-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
@@ -43,7 +48,7 @@ jobs:
     needs: check
     strategy:
       matrix:
-        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v7
@@ -56,11 +61,19 @@ jobs:
           cargo build --release --locked
           test "$(target/release/netdiagram --version)" = "netdiagram ${GITHUB_REF_NAME#v}" ||
             { echo "The tag does not match the version in Cargo.toml"; exit 1; }
-          tar -czf "netdiagram-$(uname -s)-$(uname -m).tar.gz" README.md -C target/release netdiagram
+      - name: Package
+        run: |
+          mkdir dist
+          name="dist/netdiagram-$RUNNER_OS-$RUNNER_ARCH"
+          if [ "$RUNNER_OS" = Windows ]; then
+            7z a "$name.zip" README.md ./target/release/netdiagram.exe
+          else
+            tar -czf "$name.tar.gz" README.md -C target/release netdiagram
+          fi
       - uses: actions/upload-artifact@v7
         with:
           name: netdiagram-${{ matrix.os }}
-          path: netdiagram-*.tar.gz
+          path: dist/
           if-no-files-found: error
 
   release:
@@ -77,4 +90,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh release create "$GITHUB_REF_NAME" netdiagram-*.tar.gz --verify-tag --generate-notes
+        run: gh release create "$GITHUB_REF_NAME" netdiagram-* --verify-tag --generate-notes
