@@ -83,6 +83,9 @@ match. All colours and text sizes are in `src/theme.rs`.
 `just` lists the recipes for linting, testing, building and installing. `just fuzz 300` fuzzes each
 target in `fuzz/` for 300 seconds; it needs `cargo-fuzz`.
 
+GitHub Actions and GitLab CI lint and test every change. To release, set the version in
+`Cargo.toml`, then push a matching tag such as `v0.1.0`.
+
 ## Limitations
 
 - Characters missing from DejaVu Sans, such as Chinese, Japanese, Korean and most emoji, are not
