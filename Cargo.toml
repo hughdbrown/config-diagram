@@ -1,0 +1,27 @@
+[package]
+name = "netdiagram"
+version = "0.1.0"
+edition = "2024"
+description = "Render a JSON description of devices and their connections to PNG"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+
+# resvg re-exports matching versions of usvg, tiny-skia and fontdb.
+[dependencies]
+anyhow = "=1.0.105"
+clap = { version = "=4.6.10", features = ["derive"] }
+miette = { version = "=7.6.0", features = ["fancy"] }
+petgraph = { version = "=0.8.3", default-features = false }
+resvg = { version = "=0.51.0", default-features = false, features = ["text", "fontdb"] }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+svg = { version = "=0.18.0", default-features = false }
+thiserror = "=2.0.21"
+
+[dev-dependencies]
+insta = "=1.49.0"
