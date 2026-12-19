@@ -1,0 +1,12 @@
+---
+source: tests/render.rs
+expression: report
+---
+  × unknown field `knd`, expected one of `id`, `kind`, `description`, `properties` at line 3 column 22
+   ╭─[bad.json:3:22]
+ 2 │   "nodes": [
+ 3 │     { "id": "a", "knd": "laptop" }
+   ·                      ▲
+   ·                      ╰── here
+ 4 │   ]
+   ╰────

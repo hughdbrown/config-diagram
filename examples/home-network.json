@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    { "id": "lenovo", "kind": "laptop", "description": "Lenovo ThinkPad X1", "properties": { "os": "Windows 11" } },
+    { "id": "mon1", "kind": "monitor", "description": "Dell U2723QE" },
+    { "id": "dock1", "kind": "dock", "description": "Thunderbolt 4 Dock" },
+    { "id": "rt1", "kind": "router", "description": "Home Router", "properties": { "ip": "192.168.1.1" } },
+    { "id": "sw1", "kind": "switch" },
+    { "id": "nas", "kind": "server", "description": "Synology NAS" },
+    { "id": "pixel", "kind": "phone" },
+    { "id": "cloud", "kind": "internet" }
+  ],
+  "connections": [
+    { "from": "lenovo.usbc1", "to": "dock1.tb", "op": "<->", "type": "thunderbolt", "label": "40 Gbps" },
+    { "from": "dock1.hdmi", "to": "mon1.hdmi1", "op": "-->", "type": "hdmi" },
+    { "from": "lenovo.wifi", "to": "rt1", "op": "~~", "type": "wifi", "label": "5 GHz" },
+    { "from": "rt1.wan", "to": "cloud", "op": "<->", "type": "ethernet" },
+    { "from": "sw1.p1", "to": "nas.eth0", "type": "ethernet", "label": "1 GbE" }
+  ],
+  "groups": [{ "title": "Desk", "members": ["lenovo", "dock1", "mon1"] }]
+}

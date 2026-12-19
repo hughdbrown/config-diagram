@@ -1,0 +1,145 @@
+---
+source: tests/render.rs
+expression: "render_svg(&diagram, &Theme::dark())"
+---
+<svg font-family="DejaVu Sans" height="808" viewBox="-40 -80 685 808" width="685" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#1b1b1b" height="808" rx="0" stroke="none" stroke-width="1.5" width="685" x="-40" y="-80"/>
+<g/>
+<g>
+<polyline fill="none" points="198,90 198,128 259.3,128 259.3,166" stroke="#64748b" stroke-linejoin="round" stroke-width="2.5"/>
+<polyline fill="none" points="406,90 406,128 344.8,128 344.8,166" stroke="#64748b" stroke-linejoin="round" stroke-width="2.5"/>
+<polyline fill="none" points="237.9,287.6 237.9,325.6 80,325.6 80,411.6" stroke="#3b82f6" stroke-linejoin="round" stroke-width="2.5"/>
+<polyline fill="none" points="280.6,287.6 280.6,411.6" stroke="#3b82f6" stroke-linejoin="round" stroke-width="2.5"/>
+<polyline fill="none" points="323.4,287.6 323.4,349.6 489,349.6 489,411.6" stroke="#0d9488" stroke-linejoin="round" stroke-width="2.5"/>
+<polyline fill="none" points="366.1,287.6 366.1,325.6 559,325.6 559,411.6" stroke="#8b5cf6" stroke-linejoin="round" stroke-width="2.5"/>
+<polyline fill="none" points="302,515 302,553 524,553 524,515" stroke="#db2777" stroke-dasharray="6 4" stroke-linejoin="round" stroke-width="2.5"/>
+</g>
+<g>
+<g>
+<rect fill="#242629" height="90" rx="9" stroke="#64748b" stroke-width="1.5" width="160" x="118" y="0"/>
+<path d="M6 6h12v12H6z M9 6V3 M15 6V3 M9 21v-3 M15 21v-3 M6 9H3 M6 15H3 M21 9h-3 M21 15h-3" fill="none" stroke="#64748b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(186 14.4) scale(1)"/>
+<text fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle" x="198" y="57.4">
+Keyboard
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="198" y="75.6">
+USB
+</text>
+</g>
+<g>
+<rect fill="#242629" height="90" rx="9" stroke="#64748b" stroke-width="1.5" width="160" x="326" y="0"/>
+<path d="M6 6h12v12H6z M9 6V3 M15 6V3 M9 21v-3 M15 21v-3 M6 9H3 M6 15H3 M21 9h-3 M21 15h-3" fill="none" stroke="#64748b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(394 14.4) scale(1)"/>
+<text fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle" x="406" y="57.4">
+Mouse
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="406" y="75.6">
+USB
+</text>
+</g>
+<g>
+<rect fill="#242629" height="121.6" rx="9" stroke="#64748b" stroke-width="1.5" width="191" x="206.5" y="166"/>
+<path d="M7 2h10v20H7z M10 6h4 M10 9h4 M12 17v.5" fill="none" stroke="#64748b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(290 178) scale(1)"/>
+<text fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle" x="302" y="221">
+Lenovo Desktop PC
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="302" y="239.2">
+Windows 11
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="302" y="257.4">
+Motherboard 3787
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="302" y="275.6">
+NVIDIA Graphics
+</text>
+</g>
+<g>
+<rect fill="#1e232d" height="103.4" rx="9" stroke="#3b82f6" stroke-width="1.5" width="160" x="0" y="411.6"/>
+<path d="M2 4h20v13H2z M12 17v4 M7 21h10" fill="none" stroke="#3b82f6" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(68 423.6) scale(1)"/>
+<text fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle" x="80" y="466.6">
+49" Samsung
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="80" y="484.8">
+5120 × 1440
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="80" y="503">
+Display 1
+</text>
+</g>
+<g>
+<rect fill="#1e232d" height="103.4" rx="9" stroke="#3b82f6" stroke-width="1.5" width="188" x="208" y="411.6"/>
+<path d="M2 4h20v13H2z M12 17v4 M7 21h10" fill="none" stroke="#3b82f6" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(290 423.6) scale(1)"/>
+<text fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle" x="302" y="466.6">
+Secondary Monitor
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="302" y="484.8">
+1920 × 1080
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="302" y="503">
+Display 2
+</text>
+</g>
+<g>
+<rect fill="#1a2a28" height="103.4" rx="9" stroke="#0d9488" stroke-width="1.5" width="160" x="444" y="411.6"/>
+<path d="M2 9h20v7H2z M5 12.500h3 M11 12.500h2 M16 12.500h3 M5 16v3 M19 16v3" fill="none" stroke="#0d9488" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(512 423.6) scale(1)"/>
+<text fill="#f0f0f0" font-size="15" font-weight="bold" text-anchor="middle" x="524" y="466.6">
+Violoop V4
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="524" y="484.8">
+HDMI + USB-C
+</text>
+<text fill="#f0f0f0" font-size="13" text-anchor="middle" x="524" y="503">
+Separate DC power
+</text>
+</g>
+</g>
+<g/>
+<g>
+<rect fill="#1b1b1b" height="18" rx="9" stroke="none" stroke-width="1.5" width="74.4" x="121.8" y="316.6"/>
+<text fill="#3b82f6" font-size="11" text-anchor="middle" x="158.9" y="329.6">
+DisplayPort
+</text>
+<rect fill="#1b1b1b" height="18" rx="9" stroke="none" stroke-width="1.5" width="74.4" x="243.5" y="364.6"/>
+<text fill="#3b82f6" font-size="11" text-anchor="middle" x="280.6" y="377.6">
+DisplayPort
+</text>
+<rect fill="#1b1b1b" height="18" rx="9" stroke="none" stroke-width="1.5" width="41.5" x="385.5" y="340.6"/>
+<text fill="#0d9488" font-size="11" text-anchor="middle" x="406.2" y="353.6">
+HDMI
+</text>
+<rect fill="#1b1b1b" height="18" rx="9" stroke="none" stroke-width="1.5" width="98.5" x="413.3" y="316.6"/>
+<text fill="#8b5cf6" font-size="11" text-anchor="middle" x="462.6" y="329.6">
+USB-C to USB-C
+</text>
+<rect fill="#1b1b1b" height="18" rx="9" stroke="none" stroke-width="1.5" width="140.9" x="342.6" y="544"/>
+<text fill="#db2777" font-size="11" text-anchor="middle" x="413" y="557">
+Duplicated displays 2|3
+</text>
+</g>
+<g>
+<text fill="#f0f0f0" font-size="16" font-weight="bold" x="0" y="-26">
+Violoop V4 — Windows Connection Setup
+</text>
+</g>
+<g>
+<rect fill="#1b1b1b" height="102" rx="6" stroke="#52525b" stroke-width="1.5" width="124.4" x="479.7" y="586"/>
+<polyline fill="none" points="489.7,601 523.7,601" stroke="#64748b" stroke-linejoin="round" stroke-width="2.5"/>
+<text fill="#f0f0f0" font-size="11" x="531.7" y="605">
+USB
+</text>
+<polyline fill="none" points="489.7,619 523.7,619" stroke="#8b5cf6" stroke-linejoin="round" stroke-width="2.5"/>
+<text fill="#f0f0f0" font-size="11" x="531.7" y="623">
+USB-C
+</text>
+<polyline fill="none" points="489.7,637 523.7,637" stroke="#0d9488" stroke-linejoin="round" stroke-width="2.5"/>
+<text fill="#f0f0f0" font-size="11" x="531.7" y="641">
+HDMI
+</text>
+<polyline fill="none" points="489.7,655 523.7,655" stroke="#3b82f6" stroke-linejoin="round" stroke-width="2.5"/>
+<text fill="#f0f0f0" font-size="11" x="531.7" y="659">
+DisplayPort
+</text>
+<polyline fill="none" points="489.7,673 523.7,673" stroke="#db2777" stroke-dasharray="6 4" stroke-linejoin="round" stroke-width="2.5"/>
+<text fill="#f0f0f0" font-size="11" x="531.7" y="677">
+Other
+</text>
+</g>
+</svg>

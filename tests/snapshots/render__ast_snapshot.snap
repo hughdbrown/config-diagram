@@ -1,0 +1,183 @@
+---
+source: tests/render.rs
+expression: "load(\"home-network.json\", HOME).unwrap()"
+---
+(
+    Diagram {
+        title: None,
+        nodes: [
+            Node {
+                id: "lenovo",
+                kind_name: "laptop",
+                description: Some(
+                    "Lenovo ThinkPad X1",
+                ),
+                properties: {
+                    "os": "Windows 11",
+                },
+            },
+            Node {
+                id: "mon1",
+                kind_name: "monitor",
+                description: Some(
+                    "Dell U2723QE",
+                ),
+                properties: {},
+            },
+            Node {
+                id: "dock1",
+                kind_name: "dock",
+                description: Some(
+                    "Thunderbolt 4 Dock",
+                ),
+                properties: {},
+            },
+            Node {
+                id: "rt1",
+                kind_name: "router",
+                description: Some(
+                    "Home Router",
+                ),
+                properties: {
+                    "ip": "192.168.1.1",
+                },
+            },
+            Node {
+                id: "sw1",
+                kind_name: "switch",
+                description: None,
+                properties: {},
+            },
+            Node {
+                id: "nas",
+                kind_name: "server",
+                description: Some(
+                    "Synology NAS",
+                ),
+                properties: {},
+            },
+            Node {
+                id: "pixel",
+                kind_name: "phone",
+                description: None,
+                properties: {},
+            },
+            Node {
+                id: "cloud",
+                kind_name: "internet",
+                description: None,
+                properties: {},
+            },
+        ],
+        edges: [
+            Edge {
+                from: Endpoint {
+                    node: "lenovo",
+                    port: Some(
+                        "usbc1",
+                    ),
+                },
+                to: Endpoint {
+                    node: "dock1",
+                    port: Some(
+                        "tb",
+                    ),
+                },
+                op: Both,
+                type_name: Some(
+                    "thunderbolt",
+                ),
+                label_text: Some(
+                    "40 Gbps",
+                ),
+            },
+            Edge {
+                from: Endpoint {
+                    node: "dock1",
+                    port: Some(
+                        "hdmi",
+                    ),
+                },
+                to: Endpoint {
+                    node: "mon1",
+                    port: Some(
+                        "hdmi1",
+                    ),
+                },
+                op: Directed,
+                type_name: Some(
+                    "hdmi",
+                ),
+                label_text: None,
+            },
+            Edge {
+                from: Endpoint {
+                    node: "lenovo",
+                    port: Some(
+                        "wifi",
+                    ),
+                },
+                to: Endpoint {
+                    node: "rt1",
+                    port: None,
+                },
+                op: Wireless,
+                type_name: Some(
+                    "wifi",
+                ),
+                label_text: Some(
+                    "5 GHz",
+                ),
+            },
+            Edge {
+                from: Endpoint {
+                    node: "rt1",
+                    port: Some(
+                        "wan",
+                    ),
+                },
+                to: Endpoint {
+                    node: "cloud",
+                    port: None,
+                },
+                op: Both,
+                type_name: Some(
+                    "ethernet",
+                ),
+                label_text: None,
+            },
+            Edge {
+                from: Endpoint {
+                    node: "sw1",
+                    port: Some(
+                        "p1",
+                    ),
+                },
+                to: Endpoint {
+                    node: "nas",
+                    port: Some(
+                        "eth0",
+                    ),
+                },
+                op: Plain,
+                type_name: Some(
+                    "ethernet",
+                ),
+                label_text: Some(
+                    "1 GbE",
+                ),
+            },
+        ],
+        groups: [
+            Group {
+                title: "Desk",
+                members: [
+                    "lenovo",
+                    "dock1",
+                    "mon1",
+                ],
+            },
+        ],
+    },
+    [],
+)

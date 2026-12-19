@@ -1,0 +1,20 @@
+{
+  "title": "Violoop V4 — Windows Connection Setup",
+  "nodes": [
+    { "id": "keyboard", "kind": "device", "description": "Keyboard\nUSB" },
+    { "id": "mouse", "kind": "device", "description": "Mouse\nUSB" },
+    { "id": "lenovo", "kind": "desktop", "description": "Lenovo Desktop PC\nWindows 11\nMotherboard 3787\nNVIDIA Graphics" },
+    { "id": "samsung", "kind": "monitor", "description": "49\" Samsung\n5120 × 1440\nDisplay 1" },
+    { "id": "secondary", "kind": "monitor", "description": "Secondary Monitor\n1920 × 1080\nDisplay 2" },
+    { "id": "violoop", "kind": "dock", "description": "Violoop V4\nHDMI + USB-C\nSeparate DC power" }
+  ],
+  "connections": [
+    { "from": "keyboard", "to": "lenovo", "type": "usb" },
+    { "from": "mouse", "to": "lenovo", "type": "usb" },
+    { "from": "lenovo", "to": "samsung", "type": "displayport", "label": "DisplayPort" },
+    { "from": "lenovo", "to": "secondary", "type": "displayport", "label": "DisplayPort" },
+    { "from": "lenovo", "to": "violoop", "type": "hdmi", "label": "HDMI" },
+    { "from": "lenovo", "to": "violoop", "type": "usbc", "label": "USB-C to USB-C" },
+    { "from": "secondary", "to": "violoop", "op": "~~", "type": "other", "label": "Duplicated displays 2|3" }
+  ]
+}
