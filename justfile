@@ -29,7 +29,16 @@ examples:
         echo "$output"; \
     done
 
+# AddressSanitizer needs nightly and hangs on recent macOS; the crate forbids unsafe code anyway.
+# Fuzz each target for a number of seconds (needs cargo-fuzz)
+fuzz seconds="60":
+    mkdir -p fuzz/corpus/input
+    cp examples/*.json fuzz/corpus/input/
+    cargo fuzz run --sanitizer none input -- -max_total_time={{seconds}} -timeout=10 -dict=fuzz/json.dict
+    cargo fuzz run --sanitizer none diagram -- -max_total_time={{seconds}} -timeout=10 -max_len=2048 -len_control=0
+
 # Delete Rust build artifacts and the rendered example PNGs
 clean:
     cargo clean
+    cargo clean --manifest-path fuzz/Cargo.toml
     rm -f examples/*.png

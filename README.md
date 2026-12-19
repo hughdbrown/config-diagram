@@ -78,6 +78,11 @@ and scales to any `--scale`. Text uses only the bundled DejaVu Sans fonts
 `usvg`, `tiny-skia` and `fontdb` are used through `resvg`'s re-exports, so their versions always
 match. All colours and text sizes are in `src/theme.rs`.
 
+## Development
+
+`just` lists the recipes for linting, testing, building and installing. `just fuzz 300` fuzzes each
+target in `fuzz/` for 300 seconds; it needs `cargo-fuzz`.
+
 ## Limitations
 
 - Characters missing from DejaVu Sans, such as Chinese, Japanese, Korean and most emoji, are not

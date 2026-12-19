@@ -1,0 +1,31 @@
+[package]
+name = "netdiagram-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+# Keeps this crate out of the main build.
+[workspace]
+
+[dependencies]
+libfuzzer-sys = { version = "=0.4.13", features = ["arbitrary-derive"] }
+miette = "7"
+netdiagram = { path = ".." }
+serde_json = "1"
+
+[[bin]]
+name = "input"
+path = "fuzz_targets/input.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "diagram"
+path = "fuzz_targets/diagram.rs"
+test = false
+doc = false
+bench = false
