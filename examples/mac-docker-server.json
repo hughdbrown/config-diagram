@@ -1,0 +1,22 @@
+{
+  "title": "Mac Server: Docker Compose Services behind nginx",
+  "nodes": [
+    { "id": "mac", "kind": "server", "description": "Mac Server\nPublished host ports", "properties": { "os": "macOS + Docker" } },
+    { "id": "nginx", "kind": "device", "description": "nginx\nReverse proxy" },
+    { "id": "fastapi", "kind": "device", "description": "FastAPI\nPython server" },
+    { "id": "postgres", "kind": "storage", "description": "PostgreSQL\nDatabase" },
+    { "id": "redis", "kind": "storage", "description": "Redis\nCache" }
+  ],
+  "connections": [
+    { "from": "mac.80", "to": "nginx.80", "op": "-->", "label": "HTTP" },
+    { "from": "mac.443", "to": "nginx.443", "op": "-->", "label": "HTTPS" },
+    { "from": "mac.5432", "to": "nginx.5432", "op": "-->", "label": "Postgres" },
+    { "from": "mac.6379", "to": "nginx.6379", "op": "-->", "label": "Redis" },
+    { "from": "nginx", "to": "fastapi.8000", "op": "-->", "label": "HTTP proxy" },
+    { "from": "nginx", "to": "postgres.5432", "op": "-->", "label": "TCP stream" },
+    { "from": "nginx", "to": "redis.6379", "op": "-->", "label": "TCP stream" }
+  ],
+  "groups": [
+    { "title": "docker-compose containers", "members": ["nginx", "fastapi", "postgres", "redis"] }
+  ]
+}

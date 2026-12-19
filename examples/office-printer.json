@@ -1,0 +1,18 @@
+{
+  "title": "Office Network",
+  "nodes": [
+    { "id": "macbook", "kind": "laptop", "description": "MacBook Pro", "properties": { "os": "macOS" } },
+    { "id": "switch1", "kind": "switch", "description": "Switch 1\nNetgear MS-308", "properties": { "speed": "up to 2.5 Gbps" } },
+    { "id": "switch2", "kind": "switch", "description": "Switch 2\nNetgear MS-308", "properties": { "speed": "up to 2.5 Gbps" } },
+    { "id": "spark", "kind": "server", "description": "NVIDIA DGX Spark\nGitLab (Docker container)\nOllama on port 11434\nLLM: QWEN4-35b:a3b" },
+    { "id": "printer", "kind": "printer", "description": "HP LaserJet" },
+    { "id": "router", "kind": "router", "description": "Comcast Router" }
+  ],
+  "connections": [
+    { "from": "macbook.en0", "to": "switch1.port 1", "type": "ethernet" },
+    { "from": "switch1.port 2", "to": "spark.LAN", "type": "ethernet" },
+    { "from": "switch1.port 8", "to": "switch2.port 8", "type": "ethernet", "label": "uplink" },
+    { "from": "switch2.port 1", "to": "printer.LAN", "type": "ethernet" },
+    { "from": "switch2.port 2", "to": "router.LAN 1", "type": "ethernet" }
+  ]
+}
