@@ -8,9 +8,8 @@ netdiagram - < input.json -o out.png     # standard input
 netdiagram --check input.json            # parse and validate only
 ```
 
-![Lenovo connection setup](examples/lenovo-connection-setup.png)
-
-This image is `examples/lenovo-connection-setup.json` with `--theme dark`.
+`just examples` renders every `examples/NAME.json` to `examples/NAME.png`. The PNGs are not in git;
+`just clean` deletes them along with the Rust build artifacts.
 
 ## Input
 
