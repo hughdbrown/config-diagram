@@ -2,9 +2,9 @@
 
 Turns a JSON description of devices and their connections into a PNG.
 
-[<img src="docs/video/netdiagram.jpg" width="640" alt="Play: netdiagram in 22 seconds. A JSON file on the left, the network diagram it produces on the right">](https://github.com/hughdbrown/hughdbrown.github.io/blob/main/static/video/netdiagram.mp4)
+[<img src="docs/video/netdiagram.jpg" width="640" alt="Play: netdiagram in 22 seconds. A JSON file on the left, the network diagram it produces on the right">](https://hughdbrown.github.io/config-diagram/docs/video/netdiagram.mp4)
 
-**[Watch the video](https://github.com/hughdbrown/hughdbrown.github.io/blob/main/static/video/netdiagram.mp4)** (22 seconds, with sound)
+**[Watch the video](https://hughdbrown.github.io/config-diagram/docs/video/netdiagram.mp4)** (22 seconds, with sound)
 
 ```text
 netdiagram input.json -o output.png [--theme default|dark] [--scale 2]
