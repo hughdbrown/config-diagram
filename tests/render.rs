@@ -2,11 +2,11 @@ use netdiagram::{Error, Options, Theme, load, render_str, render_svg};
 use resvg::tiny_skia::Pixmap;
 
 const LENOVO: &str = include_str!("../examples/lenovo-connection-setup.json");
-const HOME: &str = include_str!("../examples/home-network.json");
+const HOME: &str = include_str!("../examples/home-network-with-thunderbolt-desk.json");
 
 #[test]
 fn ast_snapshot() {
-    insta::assert_debug_snapshot!(load("home-network.json", HOME).unwrap());
+    insta::assert_debug_snapshot!(load("home-network-with-thunderbolt-desk.json", HOME).unwrap());
 }
 
 #[test]

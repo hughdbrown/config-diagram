@@ -1,6 +1,6 @@
 ---
 source: tests/render.rs
-expression: "load(\"home-network.json\", HOME).unwrap()"
+expression: "load(\"home-network-with-thunderbolt-desk.json\", HOME).unwrap()"
 ---
 (
     Diagram {
