@@ -1,2 +1,4 @@
 /target
 /examples/*.png
+# Brag videos; keep only media that README.md displays, and store it outside these folders
+/brag-output*/
